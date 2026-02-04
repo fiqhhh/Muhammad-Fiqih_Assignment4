@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_102c060b1f255e3f6f9f5a2dec10c6ef {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_102c060b1f255e3f6f9f5a2dec10c6ef" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_102c060b1f255e3f6f9f5a2dec10c6ef = L.map(
+                "map_102c060b1f255e3f6f9f5a2dec10c6ef",
+                {
+                    center: [7.382208333333327, 3.889916666666662],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_beb2f1f753a61113a3b5cfcadad78d4b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_beb2f1f753a61113a3b5cfcadad78d4b.addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var marker_eb40aa1cb3173ac610a9cefb3cec6428 = L.marker(
+                [7.36694444444444, 3.93055555555555],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_d05c6ca8f4aced16ef4a74ed7b22f16b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fc25c141a56697e4fd78e7c4807cf0e1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_80633a76725c4f4d27916724bebceb83 = $(`<div id="html_80633a76725c4f4d27916724bebceb83" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 82354<br>         <b>Status:</b> Very_High<br>         <hr>         <b>Slope:</b> 67.42<br>         <b>Rainfall:</b> 65.2<br>         <b>TWI:</b> -3.58     </div>     </div>`)[0];
+                popup_fc25c141a56697e4fd78e7c4807cf0e1.setContent(html_80633a76725c4f4d27916724bebceb83);
+            
+        
+
+        marker_eb40aa1cb3173ac610a9cefb3cec6428.bindPopup(popup_fc25c141a56697e4fd78e7c4807cf0e1)
+        ;
+
+        
+    
+    
+            marker_eb40aa1cb3173ac610a9cefb3cec6428.bindTooltip(
+                `<div>
+                     Klik Info (Very_High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_eb40aa1cb3173ac610a9cefb3cec6428.setIcon(icon_d05c6ca8f4aced16ef4a74ed7b22f16b);
+            
+    
+            var marker_720b1275fceac025f3937c27738f57ba = L.marker(
+                [7.39472222222221, 3.89333333333333],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_d6250444f177ff75544505fdbd79565d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_345b936d3d996f5d2bf72c5d948a6760 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_507af3d9368fd1da430079976685bc93 = $(`<div id="html_507af3d9368fd1da430079976685bc93" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 43777<br>         <b>Status:</b> High<br>         <hr>         <b>Slope:</b> 46.69<br>         <b>Rainfall:</b> 76.9<br>         <b>TWI:</b> -8.25     </div>     </div>`)[0];
+                popup_345b936d3d996f5d2bf72c5d948a6760.setContent(html_507af3d9368fd1da430079976685bc93);
+            
+        
+
+        marker_720b1275fceac025f3937c27738f57ba.bindPopup(popup_345b936d3d996f5d2bf72c5d948a6760)
+        ;
+
+        
+    
+    
+            marker_720b1275fceac025f3937c27738f57ba.bindTooltip(
+                `<div>
+                     Klik Info (High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_720b1275fceac025f3937c27738f57ba.setIcon(icon_d6250444f177ff75544505fdbd79565d);
+            
+    
+            var marker_4ea169c2bdc87e504e08386295eb045a = L.marker(
+                [7.42416666666666, 3.91416666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_43a5f9a8e8495afba4c56688330a612a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_80ca0bc43003f1176a77e495148915d3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d898154a45a139841369755c9e7069c2 = $(`<div id="html_d898154a45a139841369755c9e7069c2" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 10365<br>         <b>Status:</b> No_Flood<br>         <hr>         <b>Slope:</b> 71.23<br>         <b>Rainfall:</b> 81.3<br>         <b>TWI:</b> -9.27     </div>     </div>`)[0];
+                popup_80ca0bc43003f1176a77e495148915d3.setContent(html_d898154a45a139841369755c9e7069c2);
+            
+        
+
+        marker_4ea169c2bdc87e504e08386295eb045a.bindPopup(popup_80ca0bc43003f1176a77e495148915d3)
+        ;
+
+        
+    
+    
+            marker_4ea169c2bdc87e504e08386295eb045a.bindTooltip(
+                `<div>
+                     Klik Info (No_Flood)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4ea169c2bdc87e504e08386295eb045a.setIcon(icon_43a5f9a8e8495afba4c56688330a612a);
+            
+    
+            var marker_9a0248b1e0585570f3006f3bb3fb0a84 = L.marker(
+                [7.41777777777777, 3.91111111111111],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_4919490e1eccf2b5b9f7dc2f2af2405a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9035c7ae41a25eac9a429202b266767e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f01a83364c6cbb371b20e2a840096fe2 = $(`<div id="html_f01a83364c6cbb371b20e2a840096fe2" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 16319<br>         <b>Status:</b> No_Flood<br>         <hr>         <b>Slope:</b> 70.67<br>         <b>Rainfall:</b> 66.0<br>         <b>TWI:</b> -9.24     </div>     </div>`)[0];
+                popup_9035c7ae41a25eac9a429202b266767e.setContent(html_f01a83364c6cbb371b20e2a840096fe2);
+            
+        
+
+        marker_9a0248b1e0585570f3006f3bb3fb0a84.bindPopup(popup_9035c7ae41a25eac9a429202b266767e)
+        ;
+
+        
+    
+    
+            marker_9a0248b1e0585570f3006f3bb3fb0a84.bindTooltip(
+                `<div>
+                     Klik Info (No_Flood)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9a0248b1e0585570f3006f3bb3fb0a84.setIcon(icon_4919490e1eccf2b5b9f7dc2f2af2405a);
+            
+    
+            var marker_b7e94dee98767dd78644cd4ddfd5d02a = L.marker(
+                [7.35083333333333, 3.84666666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_26855ad63805f6d0b6964d63a446886a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_490fb2f3f8757999cac3e5a3eae4b407 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0addedbe19230a54a19ba893e580f8ec = $(`<div id="html_0addedbe19230a54a19ba893e580f8ec" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 104596<br>         <b>Status:</b> High<br>         <hr>         <b>Slope:</b> 60.98<br>         <b>Rainfall:</b> 63.1<br>         <b>TWI:</b> -7.68     </div>     </div>`)[0];
+                popup_490fb2f3f8757999cac3e5a3eae4b407.setContent(html_0addedbe19230a54a19ba893e580f8ec);
+            
+        
+
+        marker_b7e94dee98767dd78644cd4ddfd5d02a.bindPopup(popup_490fb2f3f8757999cac3e5a3eae4b407)
+        ;
+
+        
+    
+    
+            marker_b7e94dee98767dd78644cd4ddfd5d02a.bindTooltip(
+                `<div>
+                     Klik Info (High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b7e94dee98767dd78644cd4ddfd5d02a.setIcon(icon_26855ad63805f6d0b6964d63a446886a);
+            
+    
+            var marker_a9a0df4edd3dda94b336aab9906b3d3d = L.marker(
+                [7.42194444444444, 3.90305555555555],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_ae29c9d807a8e76a712fb896168c8bea = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_298ca3ef0b6febd790a984f6c2b05ac1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a43e6d952053a328da0af9aab1b996d1 = $(`<div id="html_a43e6d952053a328da0af9aab1b996d1" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 12347<br>         <b>Status:</b> Low<br>         <hr>         <b>Slope:</b> 43.59<br>         <b>Rainfall:</b> 74.0<br>         <b>TWI:</b> -8.14     </div>     </div>`)[0];
+                popup_298ca3ef0b6febd790a984f6c2b05ac1.setContent(html_a43e6d952053a328da0af9aab1b996d1);
+            
+        
+
+        marker_a9a0df4edd3dda94b336aab9906b3d3d.bindPopup(popup_298ca3ef0b6febd790a984f6c2b05ac1)
+        ;
+
+        
+    
+    
+            marker_a9a0df4edd3dda94b336aab9906b3d3d.bindTooltip(
+                `<div>
+                     Klik Info (Low)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9a0df4edd3dda94b336aab9906b3d3d.setIcon(icon_ae29c9d807a8e76a712fb896168c8bea);
+            
+    
+            var marker_417c320621c5a22894f100db1316bf09 = L.marker(
+                [7.42666666666666, 3.88555555555555],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_006dece6afbf07623efab087ef6253dc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cce0bd661fcf41d4c5fb27f32eafe52b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c70510818aa2e2042a7d93bd36e97820 = $(`<div id="html_c70510818aa2e2042a7d93bd36e97820" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 8092<br>         <b>Status:</b> High<br>         <hr>         <b>Slope:</b> 60.50<br>         <b>Rainfall:</b> 83.4<br>         <b>TWI:</b> -6.97     </div>     </div>`)[0];
+                popup_cce0bd661fcf41d4c5fb27f32eafe52b.setContent(html_c70510818aa2e2042a7d93bd36e97820);
+            
+        
+
+        marker_417c320621c5a22894f100db1316bf09.bindPopup(popup_cce0bd661fcf41d4c5fb27f32eafe52b)
+        ;
+
+        
+    
+    
+            marker_417c320621c5a22894f100db1316bf09.bindTooltip(
+                `<div>
+                     Klik Info (High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_417c320621c5a22894f100db1316bf09.setIcon(icon_006dece6afbf07623efab087ef6253dc);
+            
+    
+            var marker_479442078b82994c1ad5bb27965a66c7 = L.marker(
+                [7.40083333333332, 3.90638888888888],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_222168dbbda26a0909256ff67e7d2023 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ce25585bb2e2a76645191dee8ed1fa5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aa45694420dd63ccff4a2c697eb28576 = $(`<div id="html_aa45694420dd63ccff4a2c697eb28576" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 35510<br>         <b>Status:</b> Moderate<br>         <hr>         <b>Slope:</b> 57.85<br>         <b>Rainfall:</b> 66.6<br>         <b>TWI:</b> -8.65     </div>     </div>`)[0];
+                popup_7ce25585bb2e2a76645191dee8ed1fa5.setContent(html_aa45694420dd63ccff4a2c697eb28576);
+            
+        
+
+        marker_479442078b82994c1ad5bb27965a66c7.bindPopup(popup_7ce25585bb2e2a76645191dee8ed1fa5)
+        ;
+
+        
+    
+    
+            marker_479442078b82994c1ad5bb27965a66c7.bindTooltip(
+                `<div>
+                     Klik Info (Moderate)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_479442078b82994c1ad5bb27965a66c7.setIcon(icon_222168dbbda26a0909256ff67e7d2023);
+            
+    
+            var marker_e89ad0dcfda2fd335a5827de394bdaf0 = L.marker(
+                [7.38388888888888, 3.91583333333333],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_43b3734f9977e238e562163a70676adb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43b3cc3f4a5d88de84095121da4bc89e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bc947bb66367c107ac77f8c4b74abaf8 = $(`<div id="html_bc947bb66367c107ac77f8c4b74abaf8" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 58837<br>         <b>Status:</b> Moderate<br>         <hr>         <b>Slope:</b> 32.51<br>         <b>Rainfall:</b> 60.5<br>         <b>TWI:</b> -7.05     </div>     </div>`)[0];
+                popup_43b3cc3f4a5d88de84095121da4bc89e.setContent(html_bc947bb66367c107ac77f8c4b74abaf8);
+            
+        
+
+        marker_e89ad0dcfda2fd335a5827de394bdaf0.bindPopup(popup_43b3cc3f4a5d88de84095121da4bc89e)
+        ;
+
+        
+    
+    
+            marker_e89ad0dcfda2fd335a5827de394bdaf0.bindTooltip(
+                `<div>
+                     Klik Info (Moderate)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e89ad0dcfda2fd335a5827de394bdaf0.setIcon(icon_43b3734f9977e238e562163a70676adb);
+            
+    
+            var marker_424eb0965d29e4c05f346acd9816418a = L.marker(
+                [7.3361111111111, 3.89666666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_202e44a9591aef6b00d7c33208344de2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cd18f98d764fbeb937942b5d5280c36 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5ff41154a8c15c3130ec91225f6c870b = $(`<div id="html_5ff41154a8c15c3130ec91225f6c870b" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 123585<br>         <b>Status:</b> Low<br>         <hr>         <b>Slope:</b> 70.67<br>         <b>Rainfall:</b> 71.2<br>         <b>TWI:</b> -7.04     </div>     </div>`)[0];
+                popup_4cd18f98d764fbeb937942b5d5280c36.setContent(html_5ff41154a8c15c3130ec91225f6c870b);
+            
+        
+
+        marker_424eb0965d29e4c05f346acd9816418a.bindPopup(popup_4cd18f98d764fbeb937942b5d5280c36)
+        ;
+
+        
+    
+    
+            marker_424eb0965d29e4c05f346acd9816418a.bindTooltip(
+                `<div>
+                     Klik Info (Low)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_424eb0965d29e4c05f346acd9816418a.setIcon(icon_202e44a9591aef6b00d7c33208344de2);
+            
+    
+            var marker_23c47371da638a7f9aabae90ca941434 = L.marker(
+                [7.39583333333333, 3.88527777777777],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_ecfae3135bea332df88fdbc66bce707e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8292dd6d20807c9eb3a2bebabf3dbacd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38158aaa62b2de779346c6d377c6709c = $(`<div id="html_38158aaa62b2de779346c6d377c6709c" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 42210<br>         <b>Status:</b> Low<br>         <hr>         <b>Slope:</b> 70.84<br>         <b>Rainfall:</b> 85.7<br>         <b>TWI:</b> -9.25     </div>     </div>`)[0];
+                popup_8292dd6d20807c9eb3a2bebabf3dbacd.setContent(html_38158aaa62b2de779346c6d377c6709c);
+            
+        
+
+        marker_23c47371da638a7f9aabae90ca941434.bindPopup(popup_8292dd6d20807c9eb3a2bebabf3dbacd)
+        ;
+
+        
+    
+    
+            marker_23c47371da638a7f9aabae90ca941434.bindTooltip(
+                `<div>
+                     Klik Info (Low)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_23c47371da638a7f9aabae90ca941434.setIcon(icon_ecfae3135bea332df88fdbc66bce707e);
+            
+    
+            var marker_95aef6fbb6208a22e7c8b56d97fe0d08 = L.marker(
+                [7.38277777777777, 3.89861111111111],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_6e2b6cd1cd07057ed4731a34c4ee9869 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7409017911c1eedcbcebcb7f4dc377ff = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f60382905da178057eb81cad5282b330 = $(`<div id="html_f60382905da178057eb81cad5282b330" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 60299<br>         <b>Status:</b> Very_High<br>         <hr>         <b>Slope:</b> 76.75<br>         <b>Rainfall:</b> 89.1<br>         <b>TWI:</b> -8.94     </div>     </div>`)[0];
+                popup_7409017911c1eedcbcebcb7f4dc377ff.setContent(html_f60382905da178057eb81cad5282b330);
+            
+        
+
+        marker_95aef6fbb6208a22e7c8b56d97fe0d08.bindPopup(popup_7409017911c1eedcbcebcb7f4dc377ff)
+        ;
+
+        
+    
+    
+            marker_95aef6fbb6208a22e7c8b56d97fe0d08.bindTooltip(
+                `<div>
+                     Klik Info (Very_High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_95aef6fbb6208a22e7c8b56d97fe0d08.setIcon(icon_6e2b6cd1cd07057ed4731a34c4ee9869);
+            
+    
+            var marker_101065b5b680b130e3cdfb04ef3a9197 = L.marker(
+                [7.3425, 3.90583333333333],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_af1b062fc859136c70d8db5a2cf2ea81 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e628c88f437a0d6d8a12674fcfbda3f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e13c8dc039cb0884acad382d9d0b8e43 = $(`<div id="html_e13c8dc039cb0884acad382d9d0b8e43" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 115780<br>         <b>Status:</b> Moderate<br>         <hr>         <b>Slope:</b> 41.47<br>         <b>Rainfall:</b> 83.4<br>         <b>TWI:</b> -5.36     </div>     </div>`)[0];
+                popup_1e628c88f437a0d6d8a12674fcfbda3f.setContent(html_e13c8dc039cb0884acad382d9d0b8e43);
+            
+        
+
+        marker_101065b5b680b130e3cdfb04ef3a9197.bindPopup(popup_1e628c88f437a0d6d8a12674fcfbda3f)
+        ;
+
+        
+    
+    
+            marker_101065b5b680b130e3cdfb04ef3a9197.bindTooltip(
+                `<div>
+                     Klik Info (Moderate)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_101065b5b680b130e3cdfb04ef3a9197.setIcon(icon_af1b062fc859136c70d8db5a2cf2ea81);
+            
+    
+            var marker_85431a9bfe7422ad2f2653cb1c1e4d2a = L.marker(
+                [7.37416666666666, 3.85416666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_775f5efe74d982714865d3ed9b65bde4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0b1415b7c53131fcde8c7fdfb2cb3527 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_86de2aa986f64ddc999f6bf39e14b890 = $(`<div id="html_86de2aa986f64ddc999f6bf39e14b890" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 71968<br>         <b>Status:</b> High<br>         <hr>         <b>Slope:</b> 58.01<br>         <b>Rainfall:</b> 66.7<br>         <b>TWI:</b> -8.66     </div>     </div>`)[0];
+                popup_0b1415b7c53131fcde8c7fdfb2cb3527.setContent(html_86de2aa986f64ddc999f6bf39e14b890);
+            
+        
+
+        marker_85431a9bfe7422ad2f2653cb1c1e4d2a.bindPopup(popup_0b1415b7c53131fcde8c7fdfb2cb3527)
+        ;
+
+        
+    
+    
+            marker_85431a9bfe7422ad2f2653cb1c1e4d2a.bindTooltip(
+                `<div>
+                     Klik Info (High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_85431a9bfe7422ad2f2653cb1c1e4d2a.setIcon(icon_775f5efe74d982714865d3ed9b65bde4);
+            
+    
+            var marker_851a97a44f5eabdf75c94042dbbc460c = L.marker(
+                [7.42166666666666, 3.86166666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_7af8a5ebf6bf073d7b1f1b049158d1fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_40ba37be36cd90c2f3827011c6a519ff = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a629cad77e7c36314f543a0b32d34c44 = $(`<div id="html_a629cad77e7c36314f543a0b32d34c44" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 12457<br>         <b>Status:</b> Very_High<br>         <hr>         <b>Slope:</b> 66.55<br>         <b>Rainfall:</b> 76.9<br>         <b>TWI:</b> -7.08     </div>     </div>`)[0];
+                popup_40ba37be36cd90c2f3827011c6a519ff.setContent(html_a629cad77e7c36314f543a0b32d34c44);
+            
+        
+
+        marker_851a97a44f5eabdf75c94042dbbc460c.bindPopup(popup_40ba37be36cd90c2f3827011c6a519ff)
+        ;
+
+        
+    
+    
+            marker_851a97a44f5eabdf75c94042dbbc460c.bindTooltip(
+                `<div>
+                     Klik Info (Very_High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_851a97a44f5eabdf75c94042dbbc460c.setIcon(icon_7af8a5ebf6bf073d7b1f1b049158d1fa);
+            
+    
+            var marker_9b81a652ee7c3b38816e5ffee33c5de1 = L.marker(
+                [7.32194444444444, 3.89083333333333],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_ea16dece8e302620a8b439007dbf8f33 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ef534fe5491d0c4e51a9c706b6effd44 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a9a896d6aef91e19bc71454274123a07 = $(`<div id="html_a9a896d6aef91e19bc71454274123a07" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 138008<br>         <b>Status:</b> No_Flood<br>         <hr>         <b>Slope:</b> 68.77<br>         <b>Rainfall:</b> 66.7<br>         <b>TWI:</b> -8.44     </div>     </div>`)[0];
+                popup_ef534fe5491d0c4e51a9c706b6effd44.setContent(html_a9a896d6aef91e19bc71454274123a07);
+            
+        
+
+        marker_9b81a652ee7c3b38816e5ffee33c5de1.bindPopup(popup_ef534fe5491d0c4e51a9c706b6effd44)
+        ;
+
+        
+    
+    
+            marker_9b81a652ee7c3b38816e5ffee33c5de1.bindTooltip(
+                `<div>
+                     Klik Info (No_Flood)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9b81a652ee7c3b38816e5ffee33c5de1.setIcon(icon_ea16dece8e302620a8b439007dbf8f33);
+            
+    
+            var marker_60e510d4694b33f74184b57517f462b9 = L.marker(
+                [7.37722222222221, 3.85194444444444],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_24328bfa2a97906e8d7e95a25bb0bdca = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24d28d6fdf9cc1b123879bf9bb61dded = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9df9da58243527cd60ffde6d63899fab = $(`<div id="html_9df9da58243527cd60ffde6d63899fab" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 67735<br>         <b>Status:</b> No_Flood<br>         <hr>         <b>Slope:</b> 62.88<br>         <b>Rainfall:</b> 72.2<br>         <b>TWI:</b> -8.16     </div>     </div>`)[0];
+                popup_24d28d6fdf9cc1b123879bf9bb61dded.setContent(html_9df9da58243527cd60ffde6d63899fab);
+            
+        
+
+        marker_60e510d4694b33f74184b57517f462b9.bindPopup(popup_24d28d6fdf9cc1b123879bf9bb61dded)
+        ;
+
+        
+    
+    
+            marker_60e510d4694b33f74184b57517f462b9.bindTooltip(
+                `<div>
+                     Klik Info (No_Flood)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_60e510d4694b33f74184b57517f462b9.setIcon(icon_24328bfa2a97906e8d7e95a25bb0bdca);
+            
+    
+            var marker_6a7e7d6d2380d0b1c3a61a0df57f5539 = L.marker(
+                [7.3961111111111, 3.9275],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_02fdb73fa10f99b2ed91561f7f483034 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f228e65666c4c3e549f564854f90692d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b6bc1ab609c8ddc2f397cf5f21809564 = $(`<div id="html_b6bc1ab609c8ddc2f397cf5f21809564" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 41977<br>         <b>Status:</b> High<br>         <hr>         <b>Slope:</b> 56.31<br>         <b>Rainfall:</b> 76.9<br>         <b>TWI:</b> -6.98     </div>     </div>`)[0];
+                popup_f228e65666c4c3e549f564854f90692d.setContent(html_b6bc1ab609c8ddc2f397cf5f21809564);
+            
+        
+
+        marker_6a7e7d6d2380d0b1c3a61a0df57f5539.bindPopup(popup_f228e65666c4c3e549f564854f90692d)
+        ;
+
+        
+    
+    
+            marker_6a7e7d6d2380d0b1c3a61a0df57f5539.bindTooltip(
+                `<div>
+                     Klik Info (High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6a7e7d6d2380d0b1c3a61a0df57f5539.setIcon(icon_02fdb73fa10f99b2ed91561f7f483034);
+            
+    
+            var marker_2ce90352000657d13f2dbb0b2a308c2d = L.marker(
+                [7.34888888888888, 3.87416666666666],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_15d287e40e31fc312313cca6e9963b62 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_436e9dbea2db13633152a6dd56c1c1df = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a67ad19ed16b74b45a6a44184a54473c = $(`<div id="html_a67ad19ed16b74b45a6a44184a54473c" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 107339<br>         <b>Status:</b> Low<br>         <hr>         <b>Slope:</b> 74.66<br>         <b>Rainfall:</b> 89.1<br>         <b>TWI:</b> -8.79     </div>     </div>`)[0];
+                popup_436e9dbea2db13633152a6dd56c1c1df.setContent(html_a67ad19ed16b74b45a6a44184a54473c);
+            
+        
+
+        marker_2ce90352000657d13f2dbb0b2a308c2d.bindPopup(popup_436e9dbea2db13633152a6dd56c1c1df)
+        ;
+
+        
+    
+    
+            marker_2ce90352000657d13f2dbb0b2a308c2d.bindTooltip(
+                `<div>
+                     Klik Info (Low)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2ce90352000657d13f2dbb0b2a308c2d.setIcon(icon_15d287e40e31fc312313cca6e9963b62);
+            
+    
+            var marker_fafbf19c6466af40f58c1d6d34623d27 = L.marker(
+                [7.35916666666666, 3.845],
+                {
+}
+            ).addTo(map_102c060b1f255e3f6f9f5a2dec10c6ef);
+        
+    
+            var icon_38a3b3379d37f0f6740e5757fba28ec0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_59a77d191dee3330fa3a6bc5bfa3bb86 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_274815bcf46aeb6e1e1512bffb4c0ca2 = $(`<div id="html_274815bcf46aeb6e1e1512bffb4c0ca2" style="width: 100.0%; height: 100.0%;">     <div style="width:200px">         <b>ID:</b> 93018<br>         <b>Status:</b> Very_High<br>         <hr>         <b>Slope:</b> 66.48<br>         <b>Rainfall:</b> 85.7<br>         <b>TWI:</b> -7.63     </div>     </div>`)[0];
+                popup_59a77d191dee3330fa3a6bc5bfa3bb86.setContent(html_274815bcf46aeb6e1e1512bffb4c0ca2);
+            
+        
+
+        marker_fafbf19c6466af40f58c1d6d34623d27.bindPopup(popup_59a77d191dee3330fa3a6bc5bfa3bb86)
+        ;
+
+        
+    
+    
+            marker_fafbf19c6466af40f58c1d6d34623d27.bindTooltip(
+                `<div>
+                     Klik Info (Very_High)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fafbf19c6466af40f58c1d6d34623d27.setIcon(icon_38a3b3379d37f0f6740e5757fba28ec0);
+            
+</script>
+</html>
